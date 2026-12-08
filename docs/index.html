@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#E3262E" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="筋トレ記録" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>筋トレ記録</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <header id="app-header" class="app-header"></header>
+    <main id="app-main" class="app-main" role="main"></main>
+    <nav id="app-tabbar" class="tabbar" aria-label="メインナビゲーション"></nav>
+  </div>
+
+  <!-- 汎用モーダル -->
+  <div id="modal-root" class="modal-root hidden" aria-hidden="true"></div>
+
+  <!-- トースト通知 -->
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
